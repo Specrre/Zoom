@@ -1,3 +1,10 @@
+# 1.5.0
+- Updated to Geometry Dash 2.209!
+- Updated to Geode 6.1.0
+- Updated geode.node-ids to v1.25.1
+- Updated for the 2.209 API changes *(PlayLayer::init & CCTouchDispatcher::registerForcePrio)*
+- Mod is now published as `spectre.zoom`
+
 # 1.4.0
 - Updated to Geode 5.6.1 *(Sorry for the delay guys!)*
 - Fixed several mobile issues where buttons stop working after zooming

@@ -8,7 +8,7 @@ if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 if ($platform -eq "windows") {
 	geode run
 } elseif ($platform -eq "android64") {
-	adb push $PSScriptRoot/build-android64/bobby_shmurner.zoom.geode /storage/emulated/0/Android/media/com.geode.launcher/game/geode/mods/bobby_shmurner.zoom.geode
+	adb push $PSScriptRoot/build-android64/spectre.zoom.geode /storage/emulated/0/Android/media/com.geode.launcher/game/geode/mods/spectre.zoom.geode
 	adb shell am force-stop com.geode.launcher
 	adb shell am start -D -n "com.geode.launcher/com.geode.launcher.MainActivity"
 
