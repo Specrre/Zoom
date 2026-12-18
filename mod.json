@@ -9,10 +9,10 @@
 	"id": "spectre.zoom",
 	"name": "Zoooom!",
 	"version": "1.5.0",
-	"developer": "Specrre",
+	"developer": "Bobby Shmurner",
 	"description": "Allows you to zoom while paused!",
 	"links": {
-		"source": "https://github.com/Specrre/Zoom"
+		"source": "https://github.com/BobbyShmurner/Zoom"
 	},
 	"dependencies": {
 		"geode.node-ids": {
