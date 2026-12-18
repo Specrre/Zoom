@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - "main"
+      - "arena/34c2c81b-zoom"
 
 jobs:
   build:
